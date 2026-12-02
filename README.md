@@ -85,10 +85,9 @@ Cloudflare redirect rules (not this repository):
 
 Cloudflare Email Routing forwards both `@dondeale.es` and `@dondenakiss.es` to the restaurant's Gmail.
 
-Some external identifiers still use the old name and are kept on purpose: the Instagram account
-(`dondenakiss12`), the Taulada slug (`SITE.booking.taulada.slug`, `scripts/sync-menu.mjs`) and the
-Google Maps embed search (`SITE.googleMapsEmbedUrl`). Change them only after they change on those
-services.
+Some external identifiers still use the old name and are kept on purpose: the Taulada slug
+(`SITE.booking.taulada.slug`, `scripts/sync-menu.mjs`) and the Google Maps embed search
+(`SITE.googleMapsEmbedUrl`). Change them only after they change on those services.
 
 ## Analytics
 

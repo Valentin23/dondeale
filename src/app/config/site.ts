@@ -35,7 +35,7 @@ export const SITE = {
    */
   googleMapsEmbedUrl:
     'https://www.google.com/maps/embed?origin=mfe&pb=!1m3!2m1!1sDonde+Nakiss+Alicante!6i17',
-  instagramUrl: 'https://www.instagram.com/dondenakiss12/',
+  instagramUrl: 'https://www.instagram.com/dondeale1/',
   /** Price range per person, as shown on the Google Business Profile. */
   priceRange: '10-20 €',
   /**

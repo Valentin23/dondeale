@@ -16,7 +16,7 @@ describe('restaurantSchema', () => {
       opens: '20:00',
       closes: '23:00',
     });
-    expect(schema['sameAs']).toContain('https://www.instagram.com/dondenakiss12/');
+    expect(schema['sameAs']).toContain('https://www.instagram.com/dondeale1/');
   });
 
   it('points to the menu in the requested locale', () => {
