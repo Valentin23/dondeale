@@ -6,9 +6,9 @@
 import { copyFileSync, existsSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
-const SITE_URL = 'https://dondenakiss.es';
+const SITE_URL = 'https://dondeale.es';
 const DEFAULT_LOCALE = 'es';
-const OUT = 'dist/dondenakiss/browser';
+const OUT = 'dist/dondeale/browser';
 
 const pages = JSON.parse(readFileSync('src/app/i18n/pages.json', 'utf8'));
 const locales = Object.keys(pages.home);

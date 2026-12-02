@@ -8,7 +8,7 @@
   },
   "newProjectRoot": "projects",
   "projects": {
-    "dondenakiss": {
+    "dondeale": {
       "projectType": "application",
       "schematics": {
         "@schematics/angular:component": {
@@ -83,15 +83,15 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "dondenakiss:build:production"
+              "buildTarget": "dondeale:build:production"
             },
             "development": {
-              "buildTarget": "dondenakiss:build:development"
+              "buildTarget": "dondeale:build:development"
             },
-            "en": { "buildTarget": "dondenakiss:build:development,en" },
-            "fr": { "buildTarget": "dondenakiss:build:development,fr" },
-            "it": { "buildTarget": "dondenakiss:build:development,it" },
-            "pl": { "buildTarget": "dondenakiss:build:development,pl" }
+            "en": { "buildTarget": "dondeale:build:development,en" },
+            "fr": { "buildTarget": "dondeale:build:development,fr" },
+            "it": { "buildTarget": "dondeale:build:development,it" },
+            "pl": { "buildTarget": "dondeale:build:development,pl" }
           },
           "defaultConfiguration": "development"
         },

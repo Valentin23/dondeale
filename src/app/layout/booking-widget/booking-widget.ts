@@ -30,7 +30,7 @@ const WIDGET_COLORS = {
         #slot
         [attr.data-taulada-booking]="taulada.slug"
         [attr.data-lang]="locale"
-        data-title="Reservas Donde Nakiss"
+        data-title="Reservas Donde Ale"
         i18n-data-title="@@reservations.widgetTitle"
       >
         <a class="btn btn-primary" [href]="tauladaPage" i18n="@@nav.book">Reservar mesa</a>
@@ -38,7 +38,7 @@ const WIDGET_COLORS = {
     } @else if (widgetUrl) {
       <iframe
         [src]="widgetUrl"
-        title="Reservas Donde Nakiss"
+        title="Reservas Donde Ale"
         i18n-title="@@reservations.widgetTitle"
         loading="lazy"
       ></iframe>

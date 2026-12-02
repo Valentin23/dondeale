@@ -1,7 +1,7 @@
 import { InjectionToken, LOCALE_ID, inject } from '@angular/core';
 import pages from './pages.json';
 
-export const SITE_URL = 'https://dondenakiss.es';
+export const SITE_URL = 'https://dondeale.es';
 
 export const LOCALES = ['es', 'en', 'fr', 'it', 'pl'] as const;
 export type Locale = (typeof LOCALES)[number];

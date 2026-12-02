@@ -1,10 +1,10 @@
-# Donde Nakiss design system
+# Donde Ale design system
 
-Visual and verbal rules for dondenakiss.es. Tokens live in [`tokens.css`](tokens.css); approved mockups live in [`mockups/`](mockups/) (open them directly in a browser). When the code and this document disagree, update one of them in the same PR.
+Visual and verbal rules for dondeale.es. Tokens live in [`tokens.css`](tokens.css); approved mockups live in [`mockups/`](mockups/) (open them directly in a browser). When the code and this document disagree, update one of them in the same PR.
 
 ## Brand in one paragraph
 
-Donde Nakiss is a small family restaurant in Alicante (about ten tables) serving brunch in the morning and tapas, rice dishes and burgers the rest of the day, with a gluten-free option for everything. The site should feel like the place: small, green, warm and good-humoured. Never corporate, never a chain.
+Donde Ale is a small family restaurant in Alicante (about ten tables) serving brunch in the morning and tapas, rice dishes and burgers the rest of the day, with a gluten-free option for everything. The site should feel like the place: small, green, warm and good-humoured. Never corporate, never a chain.
 
 ## Voice (user-facing copy, Spanish source)
 
@@ -58,7 +58,7 @@ Files in `public/brand/` (transparent PNG):
 - `logo-dark.png` / `logo-dark-512.png`: ink (`#252B1C`) for light backgrounds.
 - `logo-light.png` / `logo-light-512.png`: bone (`#F6F4EA`) for `--dn-olive-deep` and photos.
 
-Keep clear space around it of at least the height of the word "DONDE". Do not recolour it outside these two versions. An SVG version would be better for the header; replace these files when one is available.
+Keep clear space around it of at least the height of the word "DONDE". Do not recolour it outside these two versions. The current files were cut out of a flat JPEG of the Donde Ale logo, so the edges are not as sharp as they could be. An SVG (or a large transparent PNG) from the designer would be better for the header; replace these files and the icons (`favicon.ico`, `icon-192.png`, `apple-touch-icon.png`, which use the big "A") when one is available.
 
 ## Imagery and motif
 
