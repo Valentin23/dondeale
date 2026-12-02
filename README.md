@@ -1,6 +1,6 @@
-# Donde Nakiss
+# Donde Ale
 
-Website for **Donde Nakiss Brunch & Tapas Sin Gluten**, Alicante ([dondenakiss.es](https://dondenakiss.es)).
+Website for **Donde Ale Brunch & Tapas Sin Gluten**, Alicante ([dondeale.es](https://dondeale.es)).
 
 Angular 22 with static prerendering (`outputMode: "static"`), in 5 languages with `@angular/localize`.
 Deployed on Cloudflare Pages.
@@ -23,13 +23,13 @@ Node 24 LTS; the exact version is in `.nvmrc` (Angular 22 requires >= 24.15.0).
 
 ## Languages
 
-| Language         | URL                        |
-| ---------------- | -------------------------- |
-| Spanish (source) | `dondenakiss.es/carta/`    |
-| English          | `dondenakiss.es/en/menu/`  |
-| French           | `dondenakiss.es/fr/carte/` |
-| Italian          | `dondenakiss.es/it/menu/`  |
-| Polish           | `dondenakiss.es/pl/menu/`  |
+| Language         | URL                     |
+| ---------------- | ----------------------- |
+| Spanish (source) | `dondeale.es/carta/`    |
+| English          | `dondeale.es/en/menu/`  |
+| French           | `dondeale.es/fr/carte/` |
+| Italian          | `dondeale.es/it/menu/`  |
+| Polish           | `dondeale.es/pl/menu/`  |
 
 - **Slugs**: `src/app/i18n/pages.json` is the single source of truth. Routes, the language switcher, the
   `hreflang` tags and `sitemap.xml` are all generated from it.
@@ -59,7 +59,7 @@ The GitHub repository is connected in _Workers & Pages → Pages_:
 | ---------------------- | --------------------------------- |
 | Framework preset       | None                              |
 | Build command          | `npm run build`                   |
-| Build output directory | `dist/dondenakiss/browser`        |
+| Build output directory | `dist/dondeale/browser`           |
 | Environment variable   | `NODE_VERSION` = same as `.nvmrc` |
 | Production branch      | `main`                            |
 
@@ -71,7 +71,24 @@ The postbuild step (`scripts/postbuild.mjs`):
   treating the site as an SPA.
 - Generates `sitemap.xml` with the `hreflang` alternates.
 
-Then add `dondenakiss.es` (and `www`) under _Custom domains_.
+Then add `dondeale.es` (and `www`) under _Custom domains_.
+
+### Old and secondary domains
+
+The restaurant was called Donde Nakiss until December 2026. `dondeale.es` is the only domain that
+serves the site. The others answer with a 301 to the same path on `https://dondeale.es`, through
+Cloudflare redirect rules (not this repository):
+
+- `dondenakiss.es` and `www.dondenakiss.es` (the old domain: keep it renewed so old links, QR codes and
+  email addresses keep working);
+- `dondeale.com` and `www.dondeale.com`.
+
+Cloudflare Email Routing forwards both `@dondeale.es` and `@dondenakiss.es` to the restaurant's Gmail.
+
+Some external identifiers still use the old name and are kept on purpose: the Instagram account
+(`dondenakiss12`), the Taulada slug (`SITE.booking.taulada.slug`, `scripts/sync-menu.mjs`) and the
+Google Maps embed search (`SITE.googleMapsEmbedUrl`). Change them only after they change on those
+services.
 
 ## Analytics
 
@@ -81,7 +98,7 @@ Cloudflare injects the script automatically, so no code is needed. It does not u
 Link for the Google Business Profile listing:
 
 ```
-https://dondenakiss.es/?utm_source=google&utm_medium=organic&utm_campaign=gbp
+https://dondeale.es/?utm_source=google&utm_medium=organic&utm_campaign=gbp
 ```
 
 ## To do

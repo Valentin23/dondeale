@@ -2,7 +2,7 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-Website for the restaurant "Donde Nakiss Brunch & Tapas Sin Gluten" (dondenakiss.es). Angular 22, fully static prerender, 5 languages, hosted on Cloudflare Pages. The README covers deployment and the translation workflow.
+Website for the restaurant "Donde Ale Brunch & Tapas Sin Gluten" (dondeale.es). Angular 22, fully static prerender, 5 languages, hosted on Cloudflare Pages. The README covers deployment and the translation workflow.
 
 ## Conventions
 
@@ -12,7 +12,7 @@ Website for the restaurant "Donde Nakiss Brunch & Tapas Sin Gluten" (dondenakiss
 ## Commands
 
 - `npm start`: dev server in Spanish. Other languages: `npm run start:en` or `ng serve --configuration fr|it|pl`.
-- `npm run build`: production build of all 5 locales + `postbuild` (`scripts/postbuild.mjs`). Output: `dist/dondenakiss/browser`.
+- `npm run build`: production build of all 5 locales + `postbuild` (`scripts/postbuild.mjs`). Output: `dist/dondeale/browser`.
 - `npm test`: Vitest via `ng test`, no watch.
   - Single file: `npx ng test --watch=false --include src/app/i18n/locales.spec.ts`
   - By name: `npx ng test --watch=false --filter "buildRoutes"`

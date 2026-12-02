@@ -4,6 +4,6 @@
   X-Frame-Options: SAMEORIGIN
   Permissions-Policy: camera=(), microphone=(), geolocation=()
 
-# *.pages.dev URLs must not be indexed (only dondenakiss.es).
+# *.pages.dev URLs must not be indexed (only dondeale.es).
 https://:project.pages.dev/*
   X-Robots-Tag: noindex

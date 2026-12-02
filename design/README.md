@@ -1,10 +1,10 @@
-# Donde Nakiss design system
+# Donde Ale design system
 
-Visual and verbal rules for dondenakiss.es. Tokens live in [`tokens.css`](tokens.css); approved mockups live in [`mockups/`](mockups/) (open them directly in a browser). When the code and this document disagree, update one of them in the same PR.
+Visual and verbal rules for dondeale.es. Tokens live in [`tokens.css`](tokens.css); approved mockups live in [`mockups/`](mockups/) (open them directly in a browser). When the code and this document disagree, update one of them in the same PR.
 
 ## Brand in one paragraph
 
-Donde Nakiss is a small family restaurant in Alicante (about ten tables) serving brunch in the morning and tapas, rice dishes and burgers the rest of the day, with a gluten-free option for everything. The site should feel like the place: small, green, warm and good-humoured. Never corporate, never a chain.
+Donde Ale is a small family restaurant in Alicante (about ten tables) serving brunch in the morning and tapas, rice dishes and burgers the rest of the day, with a gluten-free option for everything. The site should feel like the place: small, green, warm and good-humoured. Never corporate, never a chain.
 
 ## Voice (user-facing copy, Spanish source)
 

@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 # Once the admin panel exists: Disallow: /admin
 
-Sitemap: https://dondenakiss.es/sitemap.xml
+Sitemap: https://dondeale.es/sitemap.xml

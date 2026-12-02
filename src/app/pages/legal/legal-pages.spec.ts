@@ -51,7 +51,7 @@ describe.each(['dish', 'taulada'] as const)('Privacy policy with %s', (provider)
     const processors = el.querySelector('h2 + p + ul')?.textContent ?? '';
     expect(processors).not.toContain('Google');
     // Mail to the domain's addresses passes through Cloudflare Email Routing.
-    expect(processors).toContain('@dondenakiss.es');
+    expect(processors).toContain('@dondeale.es');
     // Google Maps is the only third-party cookie that needs consent; DISH's is technical
     // and Taulada's booking form sets none.
     expect(text).toContain(

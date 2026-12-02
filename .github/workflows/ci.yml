@@ -41,5 +41,5 @@ jobs:
       - uses: actions/upload-artifact@v5
         with:
           name: site
-          path: dist/dondenakiss/browser
+          path: dist/dondeale/browser
           retention-days: 7

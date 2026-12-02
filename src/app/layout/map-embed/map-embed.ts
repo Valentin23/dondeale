@@ -19,7 +19,7 @@ import { LeafMotif } from '../leaf-motif/leaf-motif';
     @if (consent.mapsAllowed()) {
       <iframe
         [src]="embedUrl"
-        title="Mapa de Donde Nakiss en Google Maps"
+        title="Mapa de Donde Ale en Google Maps"
         i18n-title="@@map.iframeTitle"
         allowfullscreen
       ></iframe>
