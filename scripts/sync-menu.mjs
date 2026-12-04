@@ -16,7 +16,7 @@ import sharp from 'sharp';
 import { QUALITY, WIDTHS } from './photo-sizes.mjs';
 
 const TAULADA = process.env.TAULADA_URL ?? 'https://taulada.com';
-const RESTAURANT = 'dondenakiss';
+const RESTAURANT = 'dondeale';
 const OUT_JSON = 'src/app/pages/menu/menu.json';
 const PHOTO_DIR = 'public/photos/menu';
 

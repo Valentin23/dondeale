@@ -34,9 +34,9 @@ describe('BookingWidget', () => {
   it("uses Taulada's widget script, with a link for visitors without JavaScript", async () => {
     const el = await render({ provider: 'taulada' });
     const slot = el.querySelector('[data-taulada-booking]')!;
-    expect(slot.getAttribute('data-taulada-booking')).toBe('dondenakiss');
+    expect(slot.getAttribute('data-taulada-booking')).toBe('dondeale');
     expect(slot.getAttribute('data-lang')).toBe('es');
-    expect(slot.querySelector('a')?.getAttribute('href')).toBe('https://taulada.com/r/dondenakiss');
+    expect(slot.querySelector('a')?.getAttribute('href')).toBe('https://taulada.com/r/dondeale');
     expect(el.querySelector('iframe')).toBeNull();
     expect(document.querySelectorAll(`script[src="${WIDGET_SCRIPT}"]`)).toHaveLength(1);
   });

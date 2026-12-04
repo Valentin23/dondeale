@@ -67,7 +67,7 @@ export const SITE = {
   booking: {
     provider: 'taulada' as BookingProvider,
     dishWidgetUrl: 'https://reservation.dish.co/widget/hydra-06933495-a3ac-403d-9ac6-a94eaec9ea9c',
-    taulada: { origin: 'https://taulada.com', slug: 'dondenakiss' },
+    taulada: { origin: 'https://taulada.com', slug: 'dondeale' },
   },
   /** Website owner (LSSI art. 10), shown in the legal notice and the privacy policy. */
   owner: {
