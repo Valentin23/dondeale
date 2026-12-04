@@ -58,7 +58,7 @@ Files in `public/brand/` (transparent PNG):
 - `logo-dark.png` / `logo-dark-512.png`: ink (`#252B1C`) for light backgrounds.
 - `logo-light.png` / `logo-light-512.png`: bone (`#F6F4EA`) for `--dn-olive-deep` and photos.
 
-Keep clear space around it of at least the height of the word "DONDE". Do not recolour it outside these two versions. The current files were cut out of a flat JPEG of the Donde Ale logo, so the edges are not as sharp as they could be. An SVG (or a large transparent PNG) from the designer would be better for the header; replace these files and the icons (`favicon.ico`, `icon-192.png`, `apple-touch-icon.png`, which use the big "A") when one is available.
+Keep clear space around it of at least the height of the word "DONDE". Do not recolour it outside these two versions. The current files come from a 1563px PNG of the Donde Ale logo on a white background (the mark is about 660px wide), made transparent and recoloured. An SVG from the designer would be sharper; replace these files and the icons (`favicon.ico`, `icon-192.png`, `apple-touch-icon.png`, which use the big "A") when one is available.
 
 ## Imagery and motif
 
